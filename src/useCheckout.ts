@@ -1,3 +1,7 @@
+/**
+ * @tested-by ./useCheckout.test.ts
+ */
+
 import { useState, useCallback } from 'react';
 
 interface CartItem {
